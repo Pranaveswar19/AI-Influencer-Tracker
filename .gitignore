@@ -1,0 +1,57 @@
+# Environment Variables (NEVER commit these!)
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+logs.txt
+*.log
+
+# Documentation files (keeping only README.md)
+PUSH_INSTRUCTIONS.md
+MANUAL_PUSH.md
+push-to-github.ps1
+
+# Data files (if they contain sensitive info)
+# Uncomment if needed:
+# data/raw/*.csv
+# data/processed/*.csv
